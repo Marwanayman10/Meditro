@@ -1,0 +1,11 @@
+.faq-section{
+padding:80px 0;
+background:#f8f9fb;
+}
+
+.faq-section .accordion-item{
+margin-bottom:15px;
+border-radius:10px;
+overflow:hidden;
+}
+

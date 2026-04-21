@@ -1,0 +1,117 @@
+nav{
+    border-color: #fff;
+    width: 100%;
+    height: auto;
+    border-radius: 0px !important;
+    background-color: #fff;
+}
+
+nav .navbar-nav{
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    font-size: 17px;
+}
+
+nav .navbar-nav a{
+    color: var(--main-color);
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .3s ease all;
+}
+
+nav .navbar-nav a:hover,
+nav .navbar-nav a:focus{
+    color: var(--orange-color) !important;
+}
+
+nav .navbar-nav .active{
+    color: var(--orange-color) !important;
+}
+
+nav .navbar-nav .btn{
+    background-color: var(--btn-color) !important;
+    border: 1px solid var(--btn-color) !important;
+    width: 150px;
+    border-radius: 6px;
+    height: 45px;
+    font-size: 14px;
+    text-transform: uppercase;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: .3s ease-in-out !important;
+}
+
+nav .navbar-nav .btn:hover{
+    background-color: rgb(62, 62, 165) !important;
+}
+
+nav .navbar-nav .btn span{
+    background-color: white;
+    color: var(--btn-color);
+    width: 35px;
+    border-radius:4px ;
+    height: 35px;
+    text-align: center;
+    align-items: center;
+    line-height: 30px;
+    margin-left: 20px;
+    font-size: 8;
+}
+
+nav .navbar-nav .btn span svg{
+    width: 20px;
+    margin: -3px 0px;
+}
+.navbar-nav .dropdown-menu{
+    position: static;
+    background-color: #fff;
+    border: 1px solid #fff;
+}
+
+.navbar-nav .dropdown-menu li{
+    width: 100%;
+    height: 30px !important;
+    position: relative;
+}
+
+.navbar-nav .dropdown-menu a{
+    color: #444;
+    font-size: 14px;
+    line-height: 30px !important;
+    position: relative;
+    transition: .3s ease all;
+}
+
+.navbar-nav .dropdown-menu li ::before{
+    position: absolute;
+    content: "";
+    bottom: 0;
+    left: 0;
+    width: 10px;
+    height: 4px;
+    background-color: var(--main-color);
+    color: var(--main-color);
+}
+
+.navbar-nav .dropdown-menu li :hover a{
+    color: var(--btn-color);
+}
+
+.navbar-nav .dropdown-menu li a:hover{
+    color: var(--btn-color) !important;
+}
+
+nav .navbar-nav .icon{
+    font-size: 25px;
+}
+
+nav .navbar-nav .phone{
+    font-size: 18px;
+}
+
+nav .navbar-nav svg{
+    font-size: 22px;
+    height: 42px;
+}

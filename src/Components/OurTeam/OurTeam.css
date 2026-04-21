@@ -1,0 +1,30 @@
+.team-img-wrapper {
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  padding: 10px;
+  border: 2px solid var(--main-color);
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; /* شكل تقريبي للإطار */
+  transition: all 0.3s ease;
+}
+
+.card:hover .team-img-wrapper {
+  border-color: #ff7010; /* اللون البرتقالي عند الهوفر */
+  transform: scale(1.05);
+}
+
+.social-links i {
+  color: #565acf;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+h4{
+    color: var(--main-color);
+    font-weight: bold;
+
+}
+
+p{
+    color: var(--orange-color) ;
+}

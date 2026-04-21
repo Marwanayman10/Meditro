@@ -1,0 +1,30 @@
+.banner{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    text-align: center;
+    padding: 25px 0px;
+    margin-top: 0;
+  
+}
+
+.banner h2{
+    font-size: 60px;
+    margin: 20px 0px;
+    font-weight: bold;
+    line-height: 120px;
+}
+
+.banner li{
+    background-color:var(--main-color) ;
+    border: 1px solid var(--main-color);
+    text-align: center;
+    color: white;
+    width: 200px;
+    margin: 50px auto;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    border-radius: 8px;
+    line-height: 50px;
+}

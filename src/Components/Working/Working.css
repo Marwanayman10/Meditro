@@ -1,0 +1,78 @@
+.working-section {
+  padding: 80px 0;
+  background-color: #f8f9fc;
+}
+
+.section-title .subtitle {
+  color: #f17732;
+  font-weight: 600;
+}
+
+.section-title h2 {
+  font-weight: 700;
+  font-size: 36px;
+}
+
+.process-card {
+  border: none;
+  border-radius: 15px;
+  text-align: center;
+  padding: 30px 20px;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.process-card .number {
+  font-size: 60px;
+  color: var(--orange-color);
+  opacity: 0.6;
+}
+
+.tit{
+    color: var(--orange-color);
+}
+
+.process-card h5 {
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.process-card p {
+  font-size: 14px;
+  color: #333 !important;
+}
+
+.process-card:hover {
+  transform: translateY(-10px);
+}
+
+/* الكارت اللي في النص */
+.active-card {
+  background-color: #f17732;
+  color: white;
+}
+
+.active-card p{
+    color: white !important;
+}
+
+.active-card .number {
+  color: white;
+  opacity: 0.3;
+}
+
+.active-card p {
+  color: white;
+}
+
+.active-card .btn {
+  background-color: white;
+  color: #f17732;
+  border: none;
+}
+
+.but{
+    background-color: #6167dfc7;
+    color:  white;
+    
+}

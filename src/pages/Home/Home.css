@@ -1,0 +1,66 @@
+header{
+    margin-top: 0px;
+}
+
+header .row{
+    margin: 10px 0px;
+}
+
+h5{
+    color: var(--btn-color);
+    font-size: 20px;
+    margin: 40px 0px 10px 0px;
+}
+
+header h2{
+    color: var(--main-color);
+    font-size: 50px;
+    margin: 15px 0px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    text-transform: capitalize;
+}
+header button{
+    background-color: var(--orange-color);
+    color: white; 
+    border: 1px solid var(--orange-color);
+    width: 170px;
+    height: 60px;
+    border-radius: 8px;
+    margin-top: 8px;
+    transition:.2s ease ;
+}
+
+header button a{
+    color: white;
+    font-size: 17px;
+    transition:.2s ease ;
+}
+
+header button:hover a{
+    color: white;
+
+}
+
+header button:hover{
+    opacity: .8;
+    transition: .3s ease;
+}
+
+header  img{
+    max-width: 100% !important;
+    width: 460px !important;
+    height: auto;
+    animation: mover 1s infinite alternate;
+    transition: .3s ease all;
+}
+
+@keyframes mover{
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(-10px);
+    }
+}

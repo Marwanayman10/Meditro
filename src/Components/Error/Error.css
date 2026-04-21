@@ -1,0 +1,45 @@
+/* .container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    */
+
+.txt .display{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    color: var(--main-color);
+    font-weight: bold;
+    font-size: 120px;
+    
+    
+}
+
+.txt  p{
+    color: #333 !important;
+}
+
+.txt .display span{
+    margin: 0px 7px 0px 7px;
+}
+
+.txt .display svg{
+    color: #FFD872;
+}
+
+.txt .display h1{
+    color: var(--main-color) !important;
+    font-weight: bold;
+}
+
+.txt button{
+    margin-right: 20px;
+    background-color: #565ACF;
+    color: #eee;
+    border: none;
+    font-size: 20px;
+}
+

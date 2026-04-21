@@ -1,0 +1,57 @@
+/* Services.css */
+.services-section {
+    background-color: #fcfdfe; /* خلفية فاتحة جداً مريحة للعين */
+}
+
+.service-card {
+    border-radius: 15px; /* حواف دائرية كما في الصورة */
+    transition: all 0.3s ease;
+    background: #fff;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-10px); /* حركة للأعلى عند مرور الماوس */
+    box-shadow: 0 10px 25px rgba(63, 106, 216, 0.1) !important;
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: #f0f4ff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.service-icon {
+    font-size: 1.8rem;
+}
+
+.service-title {
+    color: #1a237e; /* لون كحلي غامق للنصوص */
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+
+.service-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.btn-view-more {
+    background-color: #e8efff;
+    color: #3f6ad8;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.btn-view-more:hover {
+    background-color: #3f6ad8;
+    color: #fff;
+}

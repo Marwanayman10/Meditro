@@ -1,0 +1,67 @@
+/* Login.css */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa; /* خلفية فاتحة هادئة */
+}
+
+.login-card {
+    padding: 2.5rem;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+.logo-section h2 {
+    color: #3f6ad8;
+    font-weight: 700;
+    margin-left: 10px;
+}
+
+.form-control {
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #333 !important;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.form-control:focus{
+    box-shadow: none;
+    border: 2px solid black;
+}
+
+.btn-login {
+    background-color: #3f6ad8 !important;
+    border: none !important;
+    padding: 0.7rem;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+
+.forgot-link {
+    color: #3f6ad8;
+    text-decoration: none;
+    font-size: 0.9rem;
+    display: block;
+    margin-bottom: 2rem;
+}
+
+.register-text {
+    color: #6c757d;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+}
+
+.btn-register {
+    background-color: #f3843d !important;
+    border: none !important;
+    padding: 0.7rem;
+    color: white !important;
+    font-weight: 500;
+}
