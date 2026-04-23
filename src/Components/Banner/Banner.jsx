@@ -11,8 +11,8 @@ function Banner({ title="Contact Us" , secTitle="Contact us"}) {
                 <div className="col-lg-12 col-md-12">
                     <h2>{title}</h2>
                     <li>
-                    <IoMdHome /> Home
-                     / {secTitle}</li>
+                        <Link to="/"><IoMdHome /> Home</Link> / {secTitle}
+                      </li>
                 </div>
             </div>
         </div>

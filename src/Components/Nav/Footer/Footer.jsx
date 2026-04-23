@@ -6,6 +6,7 @@ import { FaTwitter } from "react-icons/fa";
 import { FaInstagram } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
 import './Footer.css'
+import { Link } from 'react-router-dom';
 
 function Footer() {
   return (
@@ -33,12 +34,11 @@ function Footer() {
             <div className="col-md-3 col-sm-6">
                 <h2>Quick Links</h2>
                 <ul>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Services</a></li>
-                    <li><a href="#">Booking</a></li>
-                    <li><a href="#">Faq's</a></li>
-                    <li><a href="#">Blogs</a></li>
-                    <li><a href="#">Out Team</a></li>
+                    <li><Link to="/About" onClick={() => window.scrollTo(0, 0)}>About Us</Link></li>
+                    <li><Link to="/services" onClick={() => window.scrollTo(0, 0)}>Services</Link></li>
+                    <li><Link to="/booking" onClick={() => window.scrollTo(0, 0)}>Booking</Link></li>
+                    <li><Link to="/faq" onClick={() => window.scrollTo(0, 0)}>Faq's</Link></li>
+                    <li><Link to="/OurTeam" onClick={() => window.scrollTo(0, 0)}>Our Team</Link></li>
                 </ul>
 
             </div>
